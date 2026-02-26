@@ -1,7 +1,11 @@
 [package]
 name = "nura"
 version = "0.1.0"
+authors = ["Telmo Baptista"]
+license = "MIT"
 edition = "2024"
 
 [dependencies]
+color-eyre = "0.6.5"
+crossterm = "0.29.0"
 ratatui = "0.30.0"
